@@ -1,28 +1,25 @@
-# 🇲🇦→🇸🇦 Gulf Signal Tracker | Morocco-Gulf Investment Risk Analytics
+# 🇲🇦→🇸🇦 Gulf Signal Tracker
 
-**Automated daily Bullish/Bearish/Neutral signals for Morocco-Gulf strategic assets.**
+> Automated daily Bullish/Bearish/Neutral signals for Morocco-Gulf strategic assets. Built for PIF, ADQ, NEOM, and Gulf family offices.
 
-Built for investment teams at **PIF, ADQ, NEOM**, and Gulf family offices evaluating **Morocco-Gulf capital flows**, **OCP phosphate deals**, **Tanger Med logistics**, and **MAD/AED/SAR FX exposure**.
-
-[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://python.org)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Alpha-orange.svg)]()
+[![Python](https://img.shields.io/badge/Python-3.10+-blue)](https://python.org)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 ---
 
 ## 🎯 What It Does
 
-Tracks **Morocco-Gulf investment risk signals** across 4 dimensions:
+Tracks Morocco-Gulf investment risk signals:
 
-| Signal Type | Assets Tracked | Data Source |
-|-------------|----------------|-------------|
-| **Equity Prices** | TAQA (ADX), Eagle Hills exposure | yfinance |
-| **FX Rates** | MAD/AED, MAD/SAR, SAR/USD | ExchangeRate-API |
-| **Port Logistics** | Tanger Med congestion, Dakhla expansion | NewsAPI |
-| **Commodity Risk** | OCP phosphate prices, fertilizer demand | NewsAPI + Web scraping |
+| Signal | Assets | Source |
+|--------|--------|--------|
+| Equity Prices | TAQA (ADX) | yfinance |
+| FX Rates | MAD/AED, MAD/SAR | ExchangeRate-API |
+| Port Logistics | Tanger Med, Dakhla | NewsAPI |
+| Commodity Risk | OCP phosphate | NewsAPI |
 
-**Output:** Daily CSV with **BULLISH / BEARISH / NEUTRAL** signals + plain-English rationale.
+**Output:** Daily CSV with `BULLISH` / `BEARISH` / `NEUTRAL` signals + plain-English rationale.
 
 ---
 
-## 📊 Sample Output (Live Signals)
+## 📊 Sample Output
