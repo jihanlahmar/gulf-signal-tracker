@@ -1,4 +1,4 @@
-```python
+```python 
 """🇲🇦→🇸🇦 Gulf Signal Tracker | Morocco-Gulf Investment Risk Analytics"""
 from dotenv import load_dotenv
 import yfinance as yf, requests, pandas as pd, os
